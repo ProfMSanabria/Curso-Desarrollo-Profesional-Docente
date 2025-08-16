@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desafío 1: Verdadero o Falso</title>
+  <link rel="stylesheet" href="style/estilos.css">
+</head>
+
+<body>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="contenidos.html">Contenido</a></li>
+      <li><a href="desafios.html" class="active">Desafíos</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>✨ La Cueva de las Decisiones ✨</h1>
+    <p>Condicionales en Python</p>
+  </header>
+
+  <div id="progress-container">
+    <div id="progress"></div>
+  </div>
+
+  <section>
+    <h2>Desafío 2:</h2>
+    <h3>Verdadero o Falso: Este juego presenta preguntas de verdadero o falso sobre conceptos clave de las condicionales
+      en Python, como operadores y sintaxis de bloques de código.</h3>
+  </section>
+
+  <section>
+    <h2>🧩 Desafíos </h2>
+
+    <h3>Juego 1: Verdadero o Falso</h3>
+    <p>En Python, la indentación es opcional y se usa solo para mejorar la legibilidad del código. </p>
+    <select id="vf1">
+      <option value="">Seleccioná una respuesta</option>
+      <option value="verdadero">Verdadero</option>
+      <option value="falso">Falso</option>
+    </select>
+    <button onclick="verificarVF()" class="btn">Verificar</button>
+    <p id="resultadoVF" class="respuesta"></p>
+
+    <p>¿El bloque de código dentro de un `if` debe ir indentado (con espacios o tabulaciones)?</p>
+    <select id="vf2">
+      <option value="">Seleccioná una respuesta</option>
+      <option value="verdadero">Verdadero</option>
+      <option value="falso">Falso</option>
+    </select>
+    <button onclick="verificarVF2()" class="btn">Verificar</button>
+    <p id="resultadoVF2" class="respuesta"></p>
+
+    <p>¿`else` se usa para verificar una condición extra si el `if` no se cumple?</p>
+    <select id="vf3">
+      <option value="">Seleccioná una respuesta</option>
+      <option value="verdadero">Verdadero</option>
+      <option value="falso">Falso</option>
+    </select>
+    <button onclick="verificarVF3()" class="btn">Verificar</button>
+    <p id="resultadoVF3" class="respuesta"></p>
+
+    <p>¿La palabra clave `elif` es opcional y se usa para múltiples condiciones?</p>
+    <select id="vf4">
+      <option value="">Seleccioná una respuesta</option>
+      <option value="verdadero">Verdadero</option>
+      <option value="falso">Falso</option>
+    </select>
+    <button onclick="verificarVF4()" class="btn">Verificar</button>
+    <p id="resultadoVF4" class="respuesta"></p>
+
+    <div class="navigation-buttons">
+      <button onclick="window.location.href='juego1.html'" class="btn">Desafío Anterior</button>
+      <button onclick="window.location.href='juego3.html'" class="btn">Siguiente Desafío</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>Creado por: Mónica Sanabria y Ramiro Cauto.</p>
+    <p>Curso de Desarrollo Profesional Docente.</p>
+    <p>Profesores Informática EBI 2024.</p>
+    <p>Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+  </footer>
+
+  <script src="js/juego.js"></script>
+</body>
+
+</html>

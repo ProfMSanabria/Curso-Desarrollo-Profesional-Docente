@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contenido</title>
+    <link rel="stylesheet" href="style/estilos.css">
+</head>
+
+<body>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="contenidos.html" class="active">Contenido</a></li>
+            <li><a href="juego1.html">Desafíos</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>✨ La Cueva de las Decisiones ✨</h1>
+        <p>Condicionales en Python</p>
+    </header>
+
+    <div id="progress-container">
+        <div id="progress"></div>
+    </div>
+
+    <section>
+        <h2>🧠 Condicionales en Python: Enseñando a tu código a decidir</h2>
+        <h3>🌟 ¿Qué es un condicional?</h3>
+        <p>Un condicional es una de las estructuras de control. Los condicionales son como los signos de tráfico en el
+            camino de la ejecución de nuestro programa.
+            Nos permiten tomar decisiones dentro del código, lo que significa que algunas instrucciones se ejecutarán
+            sólo si se cumple una determinada condición. En Python, utilizamos las palabras claves: if, elif y else.</p>
+        <p>Imagina que estás programando un robot minero.</p>
+
+        <p>Por ejemplo:</p>
+        <blockquote>“Quieres que el robot salude con "Hola, estoy listo para comenzar", si el valor de entrada es
+            positivo”</blockquote>
+        <p>Condición: entrada > 0 </p>
+
+        <h3>🧩 ¿Cómo se escribe un condicional en Python?</h3>
+        <h3>🛠️ Estructura if</h3>
+        <p>La estructura if evalúa una condición, y si esta es verdadera (True), ejecuta el
+            bloque de código asociado.
+        </p>
+        <pre>
+            <code>
+if condición:
+    # Bloque de código que se ejecuta si la condición es verdadera.
+            </code>
+        </pre>
+
+        <p>
+            Vamos a programar a nuestro robot minero.
+        </p>
+        <pre>
+            <code>
+entrada = int(input("Ingrese un número"))
+if entrada > 0:
+    print("Hola, estoy listo para comenzar.")
+            </code>
+        </pre>
+        <p>
+            En este ejemplo, el programa pide al usuario que ingrese un número. Luego, usa una
+            declaración if para comprobar si el número es positivo (entrada > 0). Si es así, el programa imprime un
+            mensaje diciendo "Hola, estoy listo para comenzar". Recuerda, que si no se cumple la condición el mensaje no
+            se visualiza.
+        </p>
+        <h3>🛠️ Estructura else</h3>
+        <p>
+            La estructura else complementa a if. Si la condición del if es falsa (False), se ejecuta el bloque de código
+            bajo else.
+        </p>
+        <pre>
+            <code>
+if condición:
+    # Bloque de código que se ejecuta si la condición es verdadera.
+else 
+    # Bloque de código que se ejecuta si la condición es falsa.
+            </code>
+        </pre>
+        <p>
+            Ahora queremos que nuestro robot minero, muestre un mensaje cuando no se cumpla la condición.
+            El mensaje será "Solo trabajo con los números positivos"
+        </p>
+        <pre>
+            <code>
+entrada = int(input("Ingrese un número"))
+if entrada > 0:
+    print("Hola, estoy listo para comenzar.")
+else
+    print("Solo trabajo con los números positivos.")
+            </code>
+        </pre>
+        <p><strong>🗣️ Explicación:</strong> Si <code>entrada</code> es mayor a 0, se imprime "Hola, estoy listo para
+            comenzar."
+            en caso contario,"Solo trabajo con los números positivos.".</p>
+
+
+        <h3>🔍 Múltiples decisiones: if - elif - else</h3>
+        <p>
+            A menudo, cuando programamos, nos encontramos con situaciones donde no basta con preguntar "¿es esto cierto
+            o falso?". La realidad suele ser más compleja y necesitamos considerar múltiples condiciones. Por ejemplo,
+            ¿qué pasa si queremos saber si la <code>entrada </code> es positivo, negativo o cero?.
+        </p>
+        <p>
+            La estructura <code>elif </code> (else if) permite verificar múltiples condiciones.
+            Si la condición del <code>if</code> es falsa, Python evalúa la condición del elif, y así
+            sucesivamente. </p>
+        <p>
+            La palabra clave <code>elif</code> es la forma que tiene Python de decir "si las condiciones
+            anteriores no eran verdaderas, intente esta condición".
+        </p>
+        <pre>
+        <code>
+entrada = float(input("Ingrese un número: "))
+if entrada > 0:
+    print("Hola, estoy listo para comenzar.")
+elif entrada < 0:
+    print("Solo trabajo con los números positivos.")
+else:
+    print("Imposible ingresar a la mina...")
+        </code></pre>
+        <p><strong>🗣️ Explicación:</strong> Si <code>entrada</code> es mayor a 0, se imprime "Hola, estoy listo para
+            comenzar."
+            si la <code>entrada </code> es menor a 0 se imprime "Solo trabajo con los números positivos." en caso que
+            las condiciones anteriores no se cumplan imprime "Imposible ingresar a la mina...".</p>
+
+
+
+        <h3>⚠️ ¿Qué pasa si no respetás la indentación?</h3>
+        <p>Los bloques deben ir indentados correctamente.</p>
+        <p>Python utiliza la indentación (espacios en blanco al principio de una línea) para definir el alcance en el
+            código.</p>
+        <p>No hay una cantidad fija definida de espacios para la indentación, pero se recomienda usar cuatro
+            espacios por nivel de indentación. </p>
+        <pre><code># 🚫 Incorrecto
+if True:
+print("Hola")
+
+# ✅ Correcto
+if True:
+    print("Hola")</code></pre>
+
+        <h3>🧪 Otro ejemplo</h3>
+        <h4>Verificar contraseña</h4>
+        <pre><code>contraseña = input("Ingresá tu contraseña: ")
+
+if contraseña == "python123":
+    print("Bienvenido")
+else:
+    print("Contraseña incorrecta")</code></pre>
+
+
+        <h3>🎓 Mini resumen</h3>
+        <table border="1" cellpadding="8">
+            <thead>
+                <tr>
+                    <th>Componente</th>
+                    <th>¿Qué hace?</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>if</code></td>
+                    <td>Se ejecuta si la condición es verdadero</td>
+                </tr>
+                <tr>
+                    <td><code>else</code></td>
+                    <td>Se ejecuta si la condición del if es falsa</td>
+                </tr>
+                <tr>
+                    <td><code>elif</code></td>
+                    <td>Evalúa otra condición si la anterior no se cumple</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>Creado por: Mónica Sanabria y Ramiro Cauto.</p>
+        <p>Curso de Desarrollo Profesional Docente.</p>
+        <p>Profesores Informática EBI 2024.</p>
+        <p>Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+    </footer>
+
+    <script src="js/juego.js"></script>
+</body>
+
+</html>

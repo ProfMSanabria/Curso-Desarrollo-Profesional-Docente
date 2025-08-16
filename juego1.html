@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desafío 2: Selección Múltiple</title>
+  <link rel="stylesheet" href="style/estilos.css">
+</head>
+
+<body>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="contenidos.html">Contenido</a></li>
+      <li><a href="desafios.html" class="active">Desafíos</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>✨ La Cueva de las Decisiones ✨</h1>
+    <p>Condicionales en Python</p>
+  </header>
+
+  <div id="progress-container">
+    <div id="progress"></div>
+  </div>
+
+  <section>
+    <h2>Mina 1:</h2>
+    <h3>Necesitamos que el robot minero decida el camino correcto para obtener diamantes.</h3>
+    <p>Si la entrada es un número par, el robot mostrará el mensaje "Continúa avanzando.". En caso contrario, el mensaje
+      será "Camino es incorrecto." </p>
+    <section>
+      <p>¿Qué imprime este código</code>?</p>
+      <pre>
+<code>if entrada % 2 == 0:
+    print("Continúa avanzando")
+else:
+    print("Camino incorrecto")</code></pre>
+      <p>si <code>entrada = 18</code></p>
+      <select id="multi">
+        <option value="D">Seleccioná una opción</option>
+        <option value="A">"Camino incorrecto"</option>
+        <option value="B">"Continúa avanzando"</option>
+        <option value="C">Error</option>
+      </select>
+      <button onclick="verificarMultiple()" class="btn">Verificar</button>
+      <p id="resultadoMulti" class="respuesta"></p>
+
+    </section>
+  </section>
+
+  <section>
+    <h2>Mina 2:</h2>
+    <h3>Tu robot ha ingresado a  la Cueva de las Decisiones. </h3>
+    <p>Dentro de la cueva hay cajas de distintos colores: rojas, verdes, blancas y de otros colores.
+      Cada tipo de caja desencadena una acción diferente sobre los diamantes que el robot ha recolectado.
+      Tu misión es verificar si el código permite dar solución al problema.
+    </p>
+    <ul>
+      <li>caja roja, sus diamantes se duplican</li>
+      <li>caja verde, la cantidad de diamantes se reduce a la mitad.</li>
+      <li>caja blanca, pierde todos los diamantes.</li>
+      <li>caja de otro color, "Sigue buscando"</li>
+    </ul>
+    
+<iframe src="https://trinket.io/embed/python/dc73a0b0a86b" width="100%" height="300" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe>    
+
+      <p>¿Qué imprime el código anterior</code>?</p>
+ 
+      <p>si ingresa una caja de color <code>rojo</code></p>
+      <select id="multi2">
+        <option value="E">Seleccioná una opción</option>
+        <option value="A">Sigue buscando.La cantidad de diamantes es 100.</option>
+        <option value="B">La cantidad de diamantes es 200.</option>
+        <option value="C">La cantidad de diamantes es  0.</option>
+        <option value="D">Error</option>
+      </select>
+      <button onclick="verificarMultiple2()" class="btn">Verificar</button>
+      <p id="resultadoMulti2" class="respuesta"></p>
+
+  
+ 
+ 
+
+  <div class="navigation-buttons">
+    
+    <button onclick="window.location.href='juego2.html'" class="btn">Siguiente Desafío</button>
+  </div>
+  </section>
+
+  <footer>
+    <p>Creado por: Mónica Sanabria y Ramiro Cauto.</p>
+    <p>Curso de Desarrollo Profesional Docente.</p>
+    <p>Profesores Informática EBI 2024.</p>
+    <p>Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+  </footer>
+
+  <script src="js/juego.js"></script>
+</body>
+
+</html>

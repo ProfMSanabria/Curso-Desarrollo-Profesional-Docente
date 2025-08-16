@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-F-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desafío 3: Completar la Oración</title>
+  <link rel="stylesheet" href="style/estilos.css">
+</head>
+
+<body>
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="contenidos.html">Contenido</a></li>
+      <li><a href="desafios.html" class="active">Desafíos</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>✨ La Cueva de las Decisiones ✨</h1>
+    <p>Condicionales en Python</p>
+  </header>
+
+  <div id="progress-container">
+    <div id="progress"></div>
+  </div>
+
+  <section>
+    <h2>Desafío 3:</h2>
+    <h3>Completar la Oración: Los usuarios deben rellenar los espacios en blanco en oraciones para completar
+      afirmaciones sobre las palabras clave utilizadas en las estructuras condicionales de Python.</h3>
+  </section>
+
+  <section>
+    <h3>Juego 3: Completar la oración</h3>
+    <p>Completá: Un condicional en Python comienza con la palabra clave <strong>_____</strong>.</p>
+    <input type="text" id="completar" placeholder="Escribí aquí...">
+    <button onclick="verificarCompletar()" class="btn">Verificar</button>
+    <p id="resultadoCompletar" class="respuesta"></p>
+
+    <p>Completá: La palabra clave <strong>_____</strong> se utiliza para agregar múltiples condiciones.</p>
+    <input type="text" id="completar2" placeholder="Escribí aquí...">
+    <button onclick="verificarCompletar2()" class="btn">Verificar</button>
+    <p id="resultadoCompletar2" class="respuesta"></p>
+
+    <p>Completá: Si no se cumple ninguna condición anterior, Python ejecuta el bloque de <strong>_____</strong>.</p>
+    <input type="text" id="completar3" placeholder="Escribí aquí...">
+    <button onclick="verificarCompletar3()" class="btn">Verificar</button>
+    <p id="resultadoCompletar3" class="respuesta"></p>
+
+
+    <div class="navigation-buttons">
+      <button onclick="window.location.href='juego2.html'" class="btn">Desafío Anterior</button>
+      <button onclick="window.location.href='index.html'" class="btn">Inicio</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>Creado por: Mónica Sanabria y Ramiro Cauto.</p>
+    <p>Curso de Desarrollo Profesional Docente.</p>
+    <p>Profesores Informática EBI 2024.</p>
+    <p>Licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+  </footer>
+
+  <script src="js/juego.js"></script>
+</body>
+
+</html>
